@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RumahDompet — Household Budget for the Santoso Family</title>
+<meta name="description" content="RumahDompet is a household budget site for one Indonesian family: a dashboard, a cash book, monthly budgets and savings goals — all working offline, on desktop and on a phone.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#/dashboard">🏠 RumahDompet<small>Household budget · Santoso family · Jakarta</small></a>
+  <nav aria-label="Main navigation">
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/budgets">Budgets</a>
+    <a href="#/goals">Goals</a>
+  </nav>
+  <span class="spacer"></span>
+  <button id="btn-reset" type="button">↺ Reset demo data</button>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer>
+  RumahDompet — a household budget site. Your data stays in this browser (localStorage);
+  nothing is sent anywhere. Example data: the Santoso family, November 2026, Jakarta.
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
